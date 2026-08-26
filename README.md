@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/yeshi-rnj/leetcode/tree/master/0001-two-sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/yeshi-rnj/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/yeshi-rnj/leetcode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/yeshi-rnj/leetcode/tree/master/0057-insert-interval) |
 | [0215-kth-largest-element-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/yeshi-rnj/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0278-first-bad-version](https://github.com/yeshi-rnj/leetcode/tree/master/0278-first-bad-version) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0713-subarray-product-less-than-k](https://github.com/yeshi-rnj/leetcode/tree/master/0713-subarray-product-less-than-k) |
