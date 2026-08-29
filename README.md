@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/yeshi-rnj/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/yeshi-rnj/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [0973-k-closest-points-to-origin](https://github.com/yeshi-rnj/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [0980-unique-paths-iii](https://github.com/yeshi-rnj/leetcode/tree/master/0980-unique-paths-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/yeshi-rnj/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/yeshi-rnj/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yeshi-rnj/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -251,10 +252,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/yeshi-rnj/leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/yeshi-rnj/leetcode/tree/master/0037-sudoku-solver) |
+| [0980-unique-paths-iii](https://github.com/yeshi-rnj/leetcode/tree/master/0980-unique-paths-iii) |
 ## Backtracking
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/yeshi-rnj/leetcode/tree/master/0037-sudoku-solver) |
+| [0980-unique-paths-iii](https://github.com/yeshi-rnj/leetcode/tree/master/0980-unique-paths-iii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -263,4 +266,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/yeshi-rnj/leetcode/tree/master/0037-sudoku-solver) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/yeshi-rnj/leetcode/tree/master/0980-unique-paths-iii) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/yeshi-rnj/leetcode/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
