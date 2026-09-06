@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/yeshi-rnj/leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/yeshi-rnj/leetcode/tree/master/0014-longest-common-prefix) |
 | [0018-4sum](https://github.com/yeshi-rnj/leetcode/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/yeshi-rnj/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/yeshi-rnj/leetcode/tree/master/0036-valid-sudoku) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/yeshi-rnj/leetcode/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/yeshi-rnj/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/yeshi-rnj/leetcode/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/yeshi-rnj/leetcode/tree/master/0076-minimum-window-substring) |
 | [0126-word-ladder-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0126-word-ladder-ii) |
@@ -333,4 +335,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/yeshi-rnj/leetcode/tree/master/0877-stone-game) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/yeshi-rnj/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
