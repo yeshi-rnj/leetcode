@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/yeshi-rnj/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/yeshi-rnj/leetcode/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/yeshi-rnj/leetcode/tree/master/0278-first-bad-version) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0713-subarray-product-less-than-k](https://github.com/yeshi-rnj/leetcode/tree/master/0713-subarray-product-less-than-k) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/yeshi-rnj/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/yeshi-rnj/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/yeshi-rnj/leetcode/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/yeshi-rnj/leetcode/tree/master/0069-sqrtx) |
 | [0264-ugly-number-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/yeshi-rnj/leetcode/tree/master/0313-super-ugly-number) |
 | [0509-fibonacci-number](https://github.com/yeshi-rnj/leetcode/tree/master/0509-fibonacci-number) |
@@ -378,4 +380,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/yeshi-rnj/leetcode/tree/master/0509-fibonacci-number) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/yeshi-rnj/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
