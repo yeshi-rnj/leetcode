@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/yeshi-rnj/leetcode/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/yeshi-rnj/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yeshi-rnj/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/yeshi-rnj/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3765-complete-prime-number](https://github.com/yeshi-rnj/leetcode/tree/master/3765-complete-prime-number) |
 | [3870-count-commas-in-range](https://github.com/yeshi-rnj/leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yeshi-rnj/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/yeshi-rnj/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/yeshi-rnj/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Longest Increasing Subsequence
 |  |
