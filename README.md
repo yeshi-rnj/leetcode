@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yeshi-rnj/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1649-create-sorted-array-through-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1649-create-sorted-array-through-instructions) |
 | [1995-count-special-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/1995-count-special-quadruplets) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/yeshi-rnj/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2179-count-good-triplets-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/yeshi-rnj/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/yeshi-rnj/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/yeshi-rnj/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1649-create-sorted-array-through-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1649-create-sorted-array-through-instructions) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/yeshi-rnj/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2179-count-good-triplets-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sliding Window
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/yeshi-rnj/leetcode/tree/master/0475-heaters) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/yeshi-rnj/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/yeshi-rnj/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/yeshi-rnj/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
