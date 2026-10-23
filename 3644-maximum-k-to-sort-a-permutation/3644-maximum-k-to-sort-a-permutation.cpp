@@ -1,0 +1,15 @@
+class Solution {
+public:
+    int sortPermutation(vector<int>& nums) {
+        int n = nums.size();
+        int k = -1; 
+        bool sorted = true;
+        for (int i = 0; i < n; i++) {
+            if (nums[i] != i) {
+                sorted = false;
+                k &= nums[i];
+            }
+        }
+        return sorted ? 0 : k;
+    }
+};
