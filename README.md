@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2552-count-increasing-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/2552-count-increasing-quadruplets) |
+| [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/yeshi-rnj/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yeshi-rnj/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1995-count-special-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/1995-count-special-quadruplets) |
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
+| [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yeshi-rnj/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/yeshi-rnj/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0480-sliding-window-median](https://github.com/yeshi-rnj/leetcode/tree/master/0480-sliding-window-median) |
 | [0713-subarray-product-less-than-k](https://github.com/yeshi-rnj/leetcode/tree/master/0713-subarray-product-less-than-k) |
+| [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/yeshi-rnj/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Prefix Sum
 |  |
@@ -146,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/yeshi-rnj/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
+| [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/yeshi-rnj/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/yeshi-rnj/leetcode/tree/master/3886-sum-of-sortable-integers) |
