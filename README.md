@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yeshi-rnj/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/yeshi-rnj/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yeshi-rnj/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/yeshi-rnj/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/yeshi-rnj/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/yeshi-rnj/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0480-sliding-window-median](https://github.com/yeshi-rnj/leetcode/tree/master/0480-sliding-window-median) |
 | [0713-subarray-product-less-than-k](https://github.com/yeshi-rnj/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yeshi-rnj/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/yeshi-rnj/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Prefix Sum
 |  |
@@ -232,15 +234,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yeshi-rnj/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/yeshi-rnj/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/yeshi-rnj/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yeshi-rnj/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/yeshi-rnj/leetcode/tree/master/0907-sum-of-subarray-minimums) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yeshi-rnj/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/yeshi-rnj/leetcode/tree/master/0239-sliding-window-maximum) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yeshi-rnj/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -263,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/yeshi-rnj/leetcode/tree/master/0239-sliding-window-maximum) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yeshi-rnj/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -399,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yeshi-rnj/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yeshi-rnj/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/yeshi-rnj/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Merge Sort
 |  |
