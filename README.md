@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/yeshi-rnj/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/yeshi-rnj/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/yeshi-rnj/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/yeshi-rnj/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yeshi-rnj/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/yeshi-rnj/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yeshi-rnj/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/yeshi-rnj/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0480-sliding-window-median](https://github.com/yeshi-rnj/leetcode/tree/master/0480-sliding-window-median) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/yeshi-rnj/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1995-count-special-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/1995-count-special-quadruplets) |
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
 | [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/yeshi-rnj/leetcode/tree/master/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/yeshi-rnj/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/yeshi-rnj/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
