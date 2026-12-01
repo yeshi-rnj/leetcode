@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1649-create-sorted-array-through-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1649-create-sorted-array-through-instructions) |
 | [1882-process-tasks-using-servers](https://github.com/yeshi-rnj/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1995-count-special-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/1995-count-special-quadruplets) |
+| [2008-maximum-earnings-from-taxi](https://github.com/yeshi-rnj/leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yeshi-rnj/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2179-count-good-triplets-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/yeshi-rnj/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/yeshi-rnj/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1995-count-special-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/1995-count-special-quadruplets) |
+| [2008-maximum-earnings-from-taxi](https://github.com/yeshi-rnj/leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
 | [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yeshi-rnj/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/yeshi-rnj/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1649-create-sorted-array-through-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1649-create-sorted-array-through-instructions) |
+| [2008-maximum-earnings-from-taxi](https://github.com/yeshi-rnj/leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yeshi-rnj/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2179-count-good-triplets-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/yeshi-rnj/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yeshi-rnj/leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yeshi-rnj/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2008-maximum-earnings-from-taxi](https://github.com/yeshi-rnj/leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yeshi-rnj/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
@@ -232,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yeshi-rnj/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yeshi-rnj/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1643-kth-smallest-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1643-kth-smallest-instructions) |
+| [2008-maximum-earnings-from-taxi](https://github.com/yeshi-rnj/leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2552-count-increasing-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/2552-count-increasing-quadruplets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/yeshi-rnj/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
