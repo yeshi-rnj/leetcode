@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yeshi-rnj/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yeshi-rnj/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/yeshi-rnj/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1643-kth-smallest-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1643-kth-smallest-instructions) |
 | [1649-create-sorted-array-through-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1649-create-sorted-array-through-instructions) |
 | [1882-process-tasks-using-servers](https://github.com/yeshi-rnj/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1995-count-special-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/1995-count-special-quadruplets) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/yeshi-rnj/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yeshi-rnj/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yeshi-rnj/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1643-kth-smallest-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1643-kth-smallest-instructions) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2552-count-increasing-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/2552-count-increasing-quadruplets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/yeshi-rnj/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yeshi-rnj/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yeshi-rnj/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yeshi-rnj/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1643-kth-smallest-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1643-kth-smallest-instructions) |
 | [2409-count-days-spent-together](https://github.com/yeshi-rnj/leetcode/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/yeshi-rnj/leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/yeshi-rnj/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -603,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/yeshi-rnj/leetcode/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yeshi-rnj/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1643-kth-smallest-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1643-kth-smallest-instructions) |
 ## Binary Tree
 |  |
 | ------- |
