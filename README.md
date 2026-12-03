@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/yeshi-rnj/leetcode/tree/master/0475-heaters) |
 | [0480-sliding-window-median](https://github.com/yeshi-rnj/leetcode/tree/master/0480-sliding-window-median) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0705-design-hashset](https://github.com/yeshi-rnj/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/yeshi-rnj/leetcode/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/yeshi-rnj/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/yeshi-rnj/leetcode/tree/master/0875-koko-eating-bananas) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/yeshi-rnj/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0480-sliding-window-median](https://github.com/yeshi-rnj/leetcode/tree/master/0480-sliding-window-median) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0705-design-hashset](https://github.com/yeshi-rnj/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/yeshi-rnj/leetcode/tree/master/0706-design-hashmap) |
 | [1202-smallest-string-with-swaps](https://github.com/yeshi-rnj/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/yeshi-rnj/leetcode/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/yeshi-rnj/leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0705-design-hashset](https://github.com/yeshi-rnj/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/yeshi-rnj/leetcode/tree/master/0706-design-hashmap) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/yeshi-rnj/leetcode/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/yeshi-rnj/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -433,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/yeshi-rnj/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/yeshi-rnj/leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0705-design-hashset](https://github.com/yeshi-rnj/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/yeshi-rnj/leetcode/tree/master/0706-design-hashmap) |
 ## Recursion
 |  |
@@ -684,6 +688,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/yeshi-rnj/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/yeshi-rnj/leetcode/tree/master/0706-design-hashmap) |
 | [3934-smallest-unique-subarray](https://github.com/yeshi-rnj/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
