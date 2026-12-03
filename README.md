@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2552-count-increasing-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/2552-count-increasing-quadruplets) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/yeshi-rnj/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/yeshi-rnj/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/yeshi-rnj/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1995-count-special-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/1995-count-special-quadruplets) |
 | [2008-maximum-earnings-from-taxi](https://github.com/yeshi-rnj/leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2402-meeting-rooms-iii](https://github.com/yeshi-rnj/leetcode/tree/master/2402-meeting-rooms-iii) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/yeshi-rnj/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2747-count-zero-request-servers](https://github.com/yeshi-rnj/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yeshi-rnj/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/yeshi-rnj/leetcode/tree/master/0475-heaters) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yeshi-rnj/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/yeshi-rnj/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/yeshi-rnj/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Sorting
 |  |
