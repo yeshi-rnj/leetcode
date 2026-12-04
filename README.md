@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/yeshi-rnj/leetcode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yeshi-rnj/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/yeshi-rnj/leetcode/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/yeshi-rnj/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/yeshi-rnj/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yeshi-rnj/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -393,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yeshi-rnj/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/yeshi-rnj/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/yeshi-rnj/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/yeshi-rnj/leetcode/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2409-count-days-spent-together](https://github.com/yeshi-rnj/leetcode/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/yeshi-rnj/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/yeshi-rnj/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
