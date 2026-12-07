@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yeshi-rnj/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1643-kth-smallest-instructions](https://github.com/yeshi-rnj/leetcode/tree/master/1643-kth-smallest-instructions) |
 | [2008-maximum-earnings-from-taxi](https://github.com/yeshi-rnj/leetcode/tree/master/2008-maximum-earnings-from-taxi) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yeshi-rnj/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/yeshi-rnj/leetcode/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2552-count-increasing-quadruplets](https://github.com/yeshi-rnj/leetcode/tree/master/2552-count-increasing-quadruplets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/yeshi-rnj/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/yeshi-rnj/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/yeshi-rnj/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/yeshi-rnj/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yeshi-rnj/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yeshi-rnj/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/yeshi-rnj/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/yeshi-rnj/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yeshi-rnj/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yeshi-rnj/leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/yeshi-rnj/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yeshi-rnj/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yeshi-rnj/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/yeshi-rnj/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yeshi-rnj/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
