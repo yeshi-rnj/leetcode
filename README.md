@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/yeshi-rnj/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/yeshi-rnj/leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/yeshi-rnj/leetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/yeshi-rnj/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0209-minimum-size-subarray-sum](https://github.com/yeshi-rnj/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/yeshi-rnj/leetcode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/yeshi-rnj/leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/yeshi-rnj/leetcode/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/yeshi-rnj/leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/yeshi-rnj/leetcode/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0295-find-median-from-data-stream](https://github.com/yeshi-rnj/leetcode/tree/master/0295-find-median-from-data-stream) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/yeshi-rnj/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/yeshi-rnj/leetcode/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0047-permutations-ii) |
+| [0075-sort-colors](https://github.com/yeshi-rnj/leetcode/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/yeshi-rnj/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/yeshi-rnj/leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/yeshi-rnj/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -822,4 +825,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1114-print-in-order](https://github.com/yeshi-rnj/leetcode/tree/master/1114-print-in-order) |
 | [1116-print-zero-even-odd](https://github.com/yeshi-rnj/leetcode/tree/master/1116-print-zero-even-odd) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/yeshi-rnj/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/yeshi-rnj/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
