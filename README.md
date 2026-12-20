@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/yeshi-rnj/leetcode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/yeshi-rnj/leetcode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0063-unique-paths-ii) |
+| [0066-plus-one](https://github.com/yeshi-rnj/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/yeshi-rnj/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/yeshi-rnj/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0209-minimum-size-subarray-sum](https://github.com/yeshi-rnj/leetcode/tree/master/0209-minimum-size-subarray-sum) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/yeshi-rnj/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/yeshi-rnj/leetcode/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/yeshi-rnj/leetcode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/yeshi-rnj/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/yeshi-rnj/leetcode/tree/master/0069-sqrtx) |
 | [0264-ugly-number-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/yeshi-rnj/leetcode/tree/master/0313-super-ugly-number) |
