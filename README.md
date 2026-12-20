@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/yeshi-rnj/leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/yeshi-rnj/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/yeshi-rnj/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/yeshi-rnj/leetcode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/yeshi-rnj/leetcode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0063-unique-paths-ii) |
@@ -603,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/yeshi-rnj/leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/yeshi-rnj/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/yeshi-rnj/leetcode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/yeshi-rnj/leetcode/tree/master/0077-combinations) |
 | [0126-word-ladder-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0126-word-ladder-ii) |
 | [0980-unique-paths-iii](https://github.com/yeshi-rnj/leetcode/tree/master/0980-unique-paths-iii) |
@@ -610,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/yeshi-rnj/leetcode/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/yeshi-rnj/leetcode/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
