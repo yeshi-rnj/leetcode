@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/yeshi-rnj/leetcode/tree/master/0069-sqrtx) |
 | [0264-ugly-number-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/yeshi-rnj/leetcode/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/yeshi-rnj/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yeshi-rnj/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/yeshi-rnj/leetcode/tree/master/0509-fibonacci-number) |
@@ -843,4 +844,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/yeshi-rnj/leetcode/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yeshi-rnj/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
