@@ -624,6 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/yeshi-rnj/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/yeshi-rnj/leetcode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/yeshi-rnj/leetcode/tree/master/0077-combinations) |
 | [0126-word-ladder-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0126-word-ladder-ii) |
 | [0980-unique-paths-iii](https://github.com/yeshi-rnj/leetcode/tree/master/0980-unique-paths-iii) |
@@ -632,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/yeshi-rnj/leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/yeshi-rnj/leetcode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/yeshi-rnj/leetcode/tree/master/0052-n-queens-ii) |
 ## Dancing Links
 |  |
 | ------- |
